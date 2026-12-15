@@ -26,7 +26,7 @@ fn own_chopsticks(t_id: i32, id_1: i32, id_2: i32, chopsticks: Arc<Vec<Mutex<Cho
     c2.owned = true;
 
     println!("thread {t_id} sleeping for {SLEEP_TIME} sec(s)");
-    thread::sleep(Duration::from_secs(SLEEP_TIME));
+    thread::sleep(Duration::from_secs(SLEEP_TIME as u64));
 
     c1.owned = false;
     c2.owned = false;
