@@ -1,2 +1,2 @@
-# multi-processor-programming
+# concurrency-playground
 Intended to be exercises and projects relating concurrency

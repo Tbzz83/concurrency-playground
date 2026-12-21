@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.20)
-project(lock_based_concurrent_data_structures LANGUAGES CXX)
+project(lock_based_ds LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
