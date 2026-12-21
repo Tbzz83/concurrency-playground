@@ -1,6 +1,6 @@
 #include <iostream>
 #include <thread>
-#include <typeinfo>
+#include "queue.h"
 
 class MyStruct {
     public:
@@ -11,8 +11,7 @@ int main() {
     std::cout << "lock-based-concurrent-data-structures\n";
     std::cout << "hardware threads: " << std::thread::hardware_concurrency() << '\n';
 
-
-    std::cout << typeid(rref).name() << "\n";
+    threadsafe_queue<int> q{};
 
     return 0;
 }

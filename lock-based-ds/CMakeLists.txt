@@ -14,7 +14,7 @@ option(ENABLE_TSAN "Build with ThreadSanitizer" OFF)
 
 find_package(Threads REQUIRED)
 
-file(GLOB SOURCES CONFIGURE_DEPENDS src/*.cpp)
+file(GLOB SOURCES CONFIGURE_DEPENDS src/*.cpp src/*.h src/*.hpp)
 add_executable(lock-based-ds ${SOURCES})
 target_include_directories(lock-based-ds PRIVATE include)
 target_link_libraries(lock-based-ds PRIVATE Threads::Threads)
